@@ -2996,7 +2996,6 @@ load_inline(
     build_directory=str(BUILD_DIR),
 )
 _DEFLATION = 1.0e8
-_LARGE_DEFLATION = 1.0e9
 
 
 def _dc_merge(Dpair, Qpair, rho, deflation, carry_fp16):
@@ -3217,7 +3216,7 @@ _ROUTES = {
     2048: _Route(
         width=16,
         panels_per_group=8,
-        deflation_multiplier=_LARGE_DEFLATION,
+        deflation_multiplier=_DEFLATION,
         late_width=32,
         tail_size=128,
     ),
